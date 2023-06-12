@@ -2,4 +2,4 @@ Welcome to the gal wiki!
 
 ## Contents
 
-- Best Practice
+- [Best Practice](https://github.com/natsuk4ze/gal/wiki/Best-Practice)
