@@ -36,7 +36,7 @@ _Button(
 
 Here is an explanation of what we are doing here.
 
-1. When the button is pressed, it requests access to the gallery application.
+1. When the button is pressed, it requests access to the gallery app.
 
    > In this case, `Android (>=29,<23)` always returns `true` because 
 writing to the gallery app is allowed by default, otherwise a `native dialog` 
@@ -53,4 +53,4 @@ in case an image format not supported by the OS is passed.
 3. If access is denied, a dialog requesting access is displayed.
 
    > For more user friendliness, you may want to put a button 
-that jumps to the app settings using `url_laucher` or something similar.
+that jumps to the app settings using `url_laucher` or something.
