@@ -1,4 +1,4 @@
-Welcome to the gal wiki!
+Welcome to wiki💚.
 
 ## Contents
 
