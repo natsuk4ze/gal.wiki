@@ -1,13 +1,35 @@
-# Permissions
+# Permissions settings
+Here we will only discuss the versions supported by the latest Flutter stable (`Android >= 21`, `iOS >= 11`).  
+Also, there may be changes in the specifications.
 
 ## Android
 
 In `Android <23`, Write permissions to the gallery app are allowed by default.
 
-In `Android >=23 && <29`, Writing to the gallery app requires the explicit statement `<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />` in the _AndroidManifest.xml_.
+In `Android >=23 && <29`, Writing to the gallery app requires the explicit statement  
+`<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />` in the _AndroidManifest.xml_.
 
-In `Android >=29`, Write permissions to the gallery app are allowed by default.
+In `Android >=29`, Write permissions to the gallery app are allowed by default.  
+
+docs
+- [Request necessary permissions](https://developer.android.com/training/data-storage/shared/media?hl=ja#request-permissions)
 
 ## iOS
 
-TODO
+In `iOS >=11`, Write permissions to the gallery app requires the explicit statement  
+`<key>NSPhotoLibraryAddUsageDescription</key>` in the _info.plist_.  
+
+docs
+- [NSPhotoLibraryAddUsageDescription](https://developer.apple.com/documentation/bundleresources/information_property_list/nsphotolibraryaddusagedescription)
+- [requestAuthorization(_:)](https://developer.apple.com/documentation/photokit/phphotolibrary/1620736-requestauthorization)
+
+# Permissions dialogs
+
+## Android
+Talks about the version to which access is not granted by default (`Android >=23 && <29`).
+It will appear until the user checks the "Never show again" box in the dialog  
+and chooses to reject it, or until the user chooses to reject it from the app settings.
+
+## iOS
+Basically, it appears only once.
+
