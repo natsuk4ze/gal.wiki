@@ -11,7 +11,7 @@ In `Android >=23 && <29`, Writing to the gallery app requires the explicit state
 
 In `Android >=29`, Write permissions to the gallery app are allowed by default.  
 
-docs
+Docs
 - [Request necessary permissions](https://developer.android.com/training/data-storage/shared/media?hl=ja#request-permissions)
 
 ## iOS
@@ -19,7 +19,7 @@ docs
 In `iOS >=11`, Write permissions to the gallery app requires the explicit statement  
 `<key>NSPhotoLibraryAddUsageDescription</key>` in the _info.plist_.  
 
-docs
+Docs
 - [NSPhotoLibraryAddUsageDescription](https://developer.apple.com/documentation/bundleresources/information_property_list/nsphotolibraryaddusagedescription)
 - [requestAuthorization(_:)](https://developer.apple.com/documentation/photokit/phphotolibrary/1620736-requestauthorization)
 
