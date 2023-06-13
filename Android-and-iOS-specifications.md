@@ -26,7 +26,7 @@ docs
 # Permissions dialogs
 
 ## Android
-Talks about the version to which access is not granted by default (`Android >=23 && <29`).
+Talks about the version to which access is not granted by default (`Android >=23 && <29`).  
 It will appear until the user checks the "Never show again" box in the dialog  
 and chooses to reject it, or until the user chooses to reject it from the app settings.
 
