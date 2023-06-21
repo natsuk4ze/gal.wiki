@@ -40,7 +40,7 @@ Here is an explanation of what we are doing here.
 
    > The results of access requests vary in detailed behavior 
 depending on the OS type and version. To learn more, please see 
-[OS Specification page]().
+[OS specifications page](https://github.com/natsuk4ze/gal/wiki/Android-and-iOS-specifications).
 
 2. If the request is granted, the image saving process begins
 with error handling provided by `try-catch`.
