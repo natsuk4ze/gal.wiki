@@ -38,12 +38,9 @@ Here is an explanation of what we are doing here.
 
 1. When the button is pressed, it requests access to the gallery app.
 
-   > In this case, `Android (>=29,<23)` always returns `true` because 
-writing to the gallery app is allowed by default, otherwise a `native dialog` 
-is displayed for each request until the user allows it. 
-`iOS` displays the `native dialog` only once the first time, and 
-If the user is denied, `false` is always returned until 
-the setting is changed by the user.
+   > The results of access requests vary in detailed behavior 
+depending on the OS type and version. To learn more, please see 
+[OS Specification page]().
 
 2. If the request is granted, the image saving process begins
 with error handling provided by `try-catch`.
