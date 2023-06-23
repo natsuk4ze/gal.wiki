@@ -1,4 +1,4 @@
-# Permissions settings
+# Settings
 Here we will only discuss the versions supported by the latest Flutter stable (`Android >= 21`, `iOS >= 11`).  
 Also, there may be changes in the specifications.
 
@@ -23,7 +23,7 @@ Docs
 - [NSPhotoLibraryAddUsageDescription](https://developer.apple.com/documentation/bundleresources/information_property_list/nsphotolibraryaddusagedescription)
 - [requestAuthorization(_:)](https://developer.apple.com/documentation/photokit/phphotolibrary/1620736-requestauthorization)
 
-# Permissions dialogs
+# Dialogs
 
 ## Android
 Talks about the version to which access is not granted by default (`Android >=23 && <29`).  
