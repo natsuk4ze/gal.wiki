@@ -33,4 +33,8 @@ and chooses to reject it, or until the user chooses to reject it from the app se
 
 ## iOS
 Basically, it appears only once.
+> By default, the system automatically prompts the user to update their limited-library selection once per app life cycle. This automatic presentation isn’t the preferred user experience for most apps. Instead, apps need to suppress the automatic prompt and present it programmatically.
+
+### Docs
+- [Present the Limited-Library Selection Interface](https://developer.apple.com/documentation/photokit/delivering_an_enhanced_privacy_experience_in_your_photos_app#3695528)
 
