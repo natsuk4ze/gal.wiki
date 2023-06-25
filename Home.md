@@ -1,5 +1,3 @@
-# Gal Wiki
-
 - [🏠 Home](https://github.com/natsuk4ze/gal/wiki)
 - [✨ Best Practice](https://github.com/natsuk4ze/gal/wiki/Best-Practice) 
 - [🔒 Permissions](https://github.com/natsuk4ze/gal/wiki/Permissions)
