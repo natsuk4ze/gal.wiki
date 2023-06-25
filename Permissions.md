@@ -30,7 +30,7 @@ In `iOS >=11`, Write permissions to the gallery app requires the explicit statem
 ### Docs
 - [Delivering an Enhanced Privacy Experience in Your Photos App](https://developer.apple.com/documentation/photokit/delivering_an_enhanced_privacy_experience_in_your_photos_app)
 - [NSPhotoLibraryAddUsageDescription](https://developer.apple.com/documentation/bundleresources/information_property_list/nsphotolibraryaddusagedescription)
-- [requestAuthorization(_:)](https://developer.apple.com/documentation/photokit/phphotolibrary/1620736-requestauthorization)
+- [requestAuthorization(for:handler:)](https://developer.apple.com/documentation/photokit/phphotolibrary/3616053-requestauthorization)
 
 # Dialogs
 
