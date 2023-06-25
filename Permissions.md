@@ -20,7 +20,7 @@ In `iOS >=11`, Write permissions to the gallery app requires the explicit statem
 `<key>NSPhotoLibraryAddUsageDescription</key>` in the _info.plist_.  
 
 ### Docs
-- [Privacy in Swift PhotoKit](https://developer.apple.com/documentation/photokit/delivering_an_enhanced_privacy_experience_in_your_photos_app)
+- [Delivering an Enhanced Privacy Experience in Your Photos App](https://developer.apple.com/documentation/photokit/delivering_an_enhanced_privacy_experience_in_your_photos_app)
 - [NSPhotoLibraryAddUsageDescription](https://developer.apple.com/documentation/bundleresources/information_property_list/nsphotolibraryaddusagedescription)
 - [requestAuthorization(_:)](https://developer.apple.com/documentation/photokit/phphotolibrary/1620736-requestauthorization)
 
@@ -32,7 +32,7 @@ It will appear until the user checks the "Never show again" box in the dialog
 and chooses to reject it, or until the user chooses to reject it from the app settings.
 
 ## iOS
-Basically, it appears only once.
+Basically, it appears only once. Apple says
 > By default, the system automatically prompts the user to update their limited-library selection once per app life cycle. This automatic presentation isn’t the preferred user experience for most apps. Instead, apps need to suppress the automatic prompt and present it programmatically.
 
 ### Docs
