@@ -20,6 +20,7 @@ In `iOS >=11`, Write permissions to the gallery app requires the explicit statem
 `<key>NSPhotoLibraryAddUsageDescription</key>` in the _info.plist_.  
 
 ### Docs
+- [Privacy in Swift PhotoKit](https://developer.apple.com/documentation/photokit/delivering_an_enhanced_privacy_experience_in_your_photos_app)
 - [NSPhotoLibraryAddUsageDescription](https://developer.apple.com/documentation/bundleresources/information_property_list/nsphotolibraryaddusagedescription)
 - [requestAuthorization(_:)](https://developer.apple.com/documentation/photokit/phphotolibrary/1620736-requestauthorization)
 
