@@ -37,7 +37,7 @@ It will appear until the user checks the "Never show again" box in the dialog
 and chooses to reject it, or until the user chooses to reject it from the app settings.
 
 ## iOS
-Basically, it appears only once.
+Due to Apple restrictions, it can basically only be displayed once.
 
 ### Docs
 - [Present the Limited-Library Selection Interface](https://developer.apple.com/documentation/photokit/delivering_an_enhanced_privacy_experience_in_your_photos_app#3695528)
