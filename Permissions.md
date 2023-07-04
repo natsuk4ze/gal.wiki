@@ -9,9 +9,7 @@ In `Android <23`, Write permissions to the gallery app are allowed by default.
 In `Android >=23 && <29`, Writing to the gallery app requires the explicit statement  
 `<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />` in the _AndroidManifest.xml_.
 
-In `Android >=29`, Write permissions to the gallery app are allowed by default. Google says
-> On devices that run Android 10 or higher, you don't need storage-related permissions to access and modify media files that [your app owns](https://developer.android.com/training/data-storage/shared/media#app-attribution), including files in the MediaStore.Downloads collection. If you're developing a camera app, for example, you don't need to request storage-related permissions to access the photos it takes, because your app owns the images that you're writing to the media store.  
-
+In `Android >=29`, Write permissions to the gallery app are allowed by default.
 > **💡**
 In older articles and projects, sometimes it is written to add the `android:requestLegacyExternalStorage="true"` key.
 This was added as a temporary measure when Google changed the system regarding storage 
