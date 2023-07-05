@@ -3,7 +3,12 @@
 Basically, `gal` automatically identifies formats and saves media. Therefore, users of this package do not need to do their own filtering for formats.
 If an attempt is made to save media that is not supported by the OS, this package will `throw` a `GalException.notSupportedFormat`. So, it is important to properly handle the error by `try-catch`.
 
-If you encounter a `GalException` with a major file type such as mp4, please check and see if the format (video codec) is supported by the appropriate OS.
+> **💡**
+It has been confirmed that if you save MOV on Android, it will automatically convert and save as mp4. However, this can cause problems with some devices and is not recommended.
+
+
+
+If you encounter a `GalException` with a major file type such as mp4, please check and see if the format (video codec) is supported by the OS.
 Both the file type and format (video codec) must be supported.
 
 > If you want to save a video with an unsupported video codec, you may need to re-encode the video using [ffmpeg_kit_flutter](https://pub.dev/packages/ffmpeg_kit_flutter).
