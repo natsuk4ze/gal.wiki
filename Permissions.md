@@ -18,8 +18,8 @@ and its permissions in Android 10.
 
 
 ### Docs
-- [Request necessary permissions](https://developer.android.com/training/data-storage/shared/media?hl=en#request-permissions)
-- [uses-permission](https://developer.android.com/guide/topics/manifest/uses-permission-element?hl=en)
+- [Request necessary permissions](https://developer.android.com/training/data-storage/shared/media#request-permissions)
+- [uses-permission](https://developer.android.com/guide/topics/manifest/uses-permission-element)
 
 ## iOS
 
