@@ -14,7 +14,7 @@ In `Android >=29`, Write permissions to the gallery app are allowed by default.
 > **💡**
 In older articles and projects, sometimes it is written to add the `android:requestLegacyExternalStorage="true"` key.
 But the key is basically unnecessary. Because, that was added as a temporary measure when Google changed the system regarding storage 
-and its permissions in Android 10.
+and its permissions in Android API 29.
 
 
 ### Docs
