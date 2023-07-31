@@ -20,6 +20,7 @@ and its permissions in Android API 29.
 ### Docs
 - [Request necessary permissions](https://developer.android.com/training/data-storage/shared/media#request-permissions)
 - [uses-permission](https://developer.android.com/guide/topics/manifest/uses-permission-element)
+- [api-level](https://feel-log.net/android/developer/api-level)
 
 ## iOS
 
