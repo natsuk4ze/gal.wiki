@@ -39,7 +39,9 @@ and its permissions in Android API 29.
 ## iOS
 
 In `iOS >=11`, Write permissions to the gallery app requires the explicit statement  
-`<key>NSPhotoLibraryAddUsageDescription</key>` in the _info.plist_.  
+`<key>NSPhotoLibraryAddUsageDescription</key>` in the _info.plist_.
+
+If you want to save media to album, needs `NSPhotoLibraryUsageDescription` too.
 
 ### Docs
 - [Delivering an Enhanced Privacy Experience in Your Photos App](https://developer.apple.com/documentation/photokit/delivering_an_enhanced_privacy_experience_in_your_photos_app)
