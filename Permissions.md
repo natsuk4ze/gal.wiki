@@ -7,6 +7,9 @@ In iOS, the required permissions differ depending on the destination. `Gal.hasAc
 | Put to album ur app created| WRITE_EXTERNAL_STORAGE | NSPhotoLibraryUsageDescription (limited, all)|
 | Put to album ur app not created | WRITE_EXTERNAL_STORAGE | NSPhotoLibraryUsageDescription (all)|
 
+> **🚨**
+If you try to save media in an album created by someone other than your app with `NSPhotoLibraryUsageDescription` set to `limited`, your app will create a new album since it cannot reference that album.
+
 # Settings
 Here we will only discuss the versions supported by the latest Flutter stable (`Android >= 21`, `iOS >= 11`).  
 Also, there may be changes in the specifications.
