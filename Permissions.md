@@ -10,7 +10,7 @@ In iOS, it is not possible to save media to an album using only `NSPhotolibraryA
 | Put to album created by users or other apps | WRITE_EXTERNAL_STORAGE | NSPhotoLibraryUsageDescription (all) |
 
 > **🚨**
-If you try to save media in an album created by users or other apps, with `NSPhotoLibraryUsageDescription` set to `limited`, `Gal` will create a new album since it cannot reference that album.
+If you try to save media in an album created by users or other apps, with `NSPhotoLibraryUsageDescription` set to `limited`, `gal` will create a new album since it cannot reference that album.
 
 # Settings
 Here we will only discuss the versions supported by the latest Flutter stable (`Android >= 21`, `iOS >= 11`).  
