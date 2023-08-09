@@ -1,3 +1,12 @@
+# Overview
+In iOS, the required permissions differ depending on the destination. `Gal.hasAccess(toAlbum: true)` returns `true` when `NSPhotoLibraryUsageDescription` is `limited` or `all`. If you want to put media in an album other than the one your app created, you should avoid using `Gal.hasAccess` for confirmation.
+
+|             | Android | iOS       |
+|-------------|---------|-----------|
+| Just put | WRITE_EXTERNAL_STORAGE | NSPhotoLibraryAddUsageDescription or NSPhotoLibraryUsageDescription (limited, all)|
+| Put to album ur app created| WRITE_EXTERNAL_STORAGE | NSPhotoLibraryUsageDescription (limited, all)|
+| Put to album ur app not created | WRITE_EXTERNAL_STORAGE | NSPhotoLibraryUsageDescription (all)|
+
 # Settings
 Here we will only discuss the versions supported by the latest Flutter stable (`Android >= 21`, `iOS >= 11`).  
 Also, there may be changes in the specifications.
