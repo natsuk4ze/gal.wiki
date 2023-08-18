@@ -3,7 +3,7 @@
 - ## [✨ Best Practice](https://github.com/natsuk4ze/gal/wiki/Best-Practice) 
   - [sample codes](https://github.com/natsuk4ze/gal/wiki/Best-Practice#sample-codes)
   - [`putImage` vs `puImageBytes`](https://github.com/natsuk4ze/gal/wiki/Best-Practice#putimage-vs-putimagebytes)
-- ## [🔒 Permissions](https://github.com/natsuk4ze/gal/wiki/Permissions)
+- ## [🔒 Permissions](https://github.com/natsuk4ze/gal/wiki/Permissions) 
   - [settings](https://github.com/natsuk4ze/gal/wiki/Permissions#settings)
   - [dialogs](https://github.com/natsuk4ze/gal/wiki/Permissions#dialogs)
 - ## [🎥 Formats](https://github.com/natsuk4ze/gal/wiki/Formats)
