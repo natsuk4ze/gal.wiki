@@ -55,3 +55,6 @@ in case an image format not supported by the OS is passed.
 that jumps to the app settings using `url_laucher` or something.
 
 # `putMedia` vs `putMediaBytes`
+
+If there is no particular reason, you should use `putMedia`.
+
