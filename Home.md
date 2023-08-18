@@ -1,5 +1,8 @@
-- ## [🏠 Home](https://github.com/natsuk4ze/gal/wiki)
+# Index
+
 - ## [✨ Best Practice](https://github.com/natsuk4ze/gal/wiki/Best-Practice) 
+  - [sample codes](https://github.com/natsuk4ze/gal/wiki/Best-Practice#sample-codes)
+  - [`putImage` vs `puImageBytes`](https://github.com/natsuk4ze/gal/wiki/Best-Practice#putimage-vs-putimagebytes)
 - ## [🔒 Permissions](https://github.com/natsuk4ze/gal/wiki/Permissions)
 - ## [🎥 Formats](https://github.com/natsuk4ze/gal/wiki/Formats)
 - ## [📝 Readme](https://github.com/natsuk4ze/gal/blob/main/README.md)
