@@ -1,4 +1,6 @@
- Let's see this [code in example](https://github.com/natsuk4ze/gal/blob/main/example/lib/main.dart#L46-L76).
+# Sample Codes 
+
+Let's see this [code in example](https://github.com/natsuk4ze/gal/blob/main/example/lib/main.dart#L46-L76).
 
 ```dart
 _Button(
