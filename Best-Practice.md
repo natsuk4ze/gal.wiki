@@ -55,16 +55,16 @@ in case an image format not supported by the OS is passed.
 that jumps to the app settings using `url_laucher` or something.
 
 
-# `putMedia` vs `putMediaBytes`
+# `putImage` vs `putImageBytes`
 
-If there is no particular reason, you should use `putMedia`.
+If there is no particular reason, you should use `putImage`.
 
-The primary advantage of `putMedia` is the increased security in file formatting. 
-Additionally, in iOS's photo app, playback of `.gif` files is only possible when saved through `putMedia`.
-While `putMediaBytes` can save files as `.gif`, they likely won't play back in the standard photo app, 
+The primary advantage of `putImage` is the increased security in file formatting. 
+Additionally, in iOS's photo app, playback of `.gif` files is only possible when saved through `putImage`.
+While `putImageBytes` can save files as `.gif`, they likely won't play back in the standard photo app, 
 possibly due to metadata issues
 
-|             | `putMedia` | `putMediaBytes` |
+|             | `putImage` | `putImageBytes` |
 |-------------|------------|-----------------|
 |  File type  |   same as file extension     | auto-recognition |
 |  Meta Data | can pass | can not pass |
