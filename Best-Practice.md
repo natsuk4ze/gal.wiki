@@ -59,13 +59,5 @@ that jumps to the app settings using `url_laucher` or something.
 
 If there is no particular reason, you should use `putImage`.
 
-The primary advantage of `putImage` is the increased security in file formatting. 
-Additionally, in iOS's photo app, playback of `.gif` files is only possible when saved through `putImage`.
-While `putImageBytes` can save files as `.gif`, they likely won't play back in the standard photo app, 
-possibly due to metadata issues
-
-|             | `putImage` | `putImageBytes` |
-|-------------|------------|-----------------|
-|  File type  |   same as file extension     | auto-recognition |
-|  Meta Data | can pass | can not pass |
+The primary advantage of `putImage` is file extension is to be taken over from the filename. Conversely, with `putImageBytes`, this is determined automatically and may result in unintended behavior with minor devices and extensions.
 
