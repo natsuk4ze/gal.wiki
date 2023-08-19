@@ -1,7 +1,7 @@
 # Index
 
 - ## [✨ Best Practice](https://github.com/natsuk4ze/gal/wiki/Best-Practice) 
-  - [sample codes](https://github.com/natsuk4ze/gal/wiki/Best-Practice#sample-codes)
+  - [use `try-catch`](https://github.com/natsuk4ze/gal/wiki/Best-Practice#use-try-catch)
   - [`putImage` vs `puImageBytes`](https://github.com/natsuk4ze/gal/wiki/Best-Practice#putimage-vs-putimagebytes)
 - ## [🔒 Permissions](https://github.com/natsuk4ze/gal/wiki/Permissions) 
   - [settings](https://github.com/natsuk4ze/gal/wiki/Permissions#settings)
