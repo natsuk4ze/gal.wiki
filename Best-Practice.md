@@ -1,7 +1,7 @@
 # Use `try-catch`
 
 Use `try-catch` in production code. `Gal` `throw`s a `GalException` if an error occurs 
-while saving media. With `GalException.type.message` you can get a message like "Not enough space for storage." for each type.
+while saving media. With `GalException.type.message` you can get a message for each type.
 
 ```dart
 try {
@@ -9,6 +9,20 @@ try {
   await Gal.putImage(path, album: album);
 } on GalException catch (e) {
   log(e.type.message);
+}
+
+enum GalExceptionType {
+  accessDenied,
+  notEnoughSpace,
+  notSupportedFormat,
+  unexpected;
+
+  String get message => switch (this) {
+        accessDenied => 'You do not have permission to access the gallery app.',
+        notEnoughSpace => 'Not enough space for storage.',
+        notSupportedFormat => 'Unsupported file formats.',
+        unexpected => 'An unexpected error has occurred.',
+      };
 }
 ```
 
