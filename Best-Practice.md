@@ -5,8 +5,7 @@ while saving media. With `GalException.type.message` you can get a message for e
 
 ```dart
 try {
-  final path = await getFilePath('assets/done.jpg');
-  await Gal.putImage(path, album: album);
+  await Gal.putImage($path);
 } on GalException catch (e) {
   log(e.type.message);
 }
