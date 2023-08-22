@@ -1,7 +1,7 @@
 # Overview
 
 Basically, `gal` automatically identifies formats and saves media. Therefore, users of this package do not need to do their own filtering for formats.
-If an attempt is made to save media that is not supported by the OS, this package will `throw` a `GalException.notSupportedFormat`. So, it is important to properly handle the error by `try-catch`.
+If an attempt is made to save media that is not supported by the OS, this package will `throw` a `GalException.notSupportedFormat`.
 
 > **⚠️**
 **File names must include the extension**. Saving files without file extensions is currently not supported as it may cause unexpected behavior or make them unrecognizable to the gallery app.
