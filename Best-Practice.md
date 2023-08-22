@@ -35,4 +35,4 @@ The primary advantage of `putImage` is file extension is to be taken over from t
 |  **Feature**  |    putImage    |  putImageBytes  |
 |---------------|----------------|-----------------|
 | **File Name** | same as input (requires extension e.g .jpg)| "image" + $autoDetectionExtension |
-| **File Type** |               same as input                |   detect by os (auto detection)   |
+| **File Type** |               same as input                |           detect by os            |
