@@ -32,3 +32,5 @@ If there is no particular reason, you should use `putImage`.
 
 The primary advantage of `putImage` is file extension is to be taken over from the filename. Conversely, with `putImageBytes`, this is determined automatically and may result in unintended behavior with minor devices and extensions.
 
+Also, `put-` preserves the filename, so you can use any name you like.
+
