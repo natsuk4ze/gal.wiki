@@ -34,5 +34,5 @@ The primary advantage of `putImage` is file extension is to be taken over from t
 
 |  **Feature**  |                 putImage                   |           putImageBytes           |
 |---------------|--------------------------------------------|-----------------------------------|
-| **File Name** | Same as input (requires extension e.g .jpg)| "image" + $detectedExtension |
-| **File Type** |               Same as input                |          Detected by os           |
+| **File Name** | Same as input (requires extension e.g .jpg)| andorid:"image" ios:"IMG" + $detectedExtension |
+| **File Type** |               Same as input                |          Auto detect           |
