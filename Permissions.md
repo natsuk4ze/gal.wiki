@@ -7,7 +7,7 @@ In iOS, it is not possible to save media to an album using only `NSPhotolibraryA
 |-------------|---------|-----------|
 | Just put | WRITE_EXTERNAL_STORAGE | NSPhotoLibraryAddUsageDescription or NSPhotoLibraryUsageDescription (limited, all) |
 | Put to album ur app created (will create)| WRITE_EXTERNAL_STORAGE | NSPhotoLibraryUsageDescription (limited, all) |
-| Put to album created by users or other apps | WRITE_EXTERNAL_STORAGE | NSPhotoLibraryUsageDescription (all) |
+| Put to album created by users or other apps | ❌ | NSPhotoLibraryUsageDescription (all) |
 
 > **🚨**
 If you try to save media in an album created by users or other apps, with `NSPhotoLibraryUsageDescription` set to `limited`, `gal` will create a new album since it cannot reference that album.
