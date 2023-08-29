@@ -20,16 +20,11 @@ Also, there may be changes in the specifications.
 
 In `Android <23`, Write permissions to the gallery app are allowed by default.
 
-In `Android >=23 && <29`, Writing to the gallery app requires the explicit statement  
+In `Android >=23 && <=29`, Writing to the gallery app requires the explicit statement  
 `<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
                  android:maxSdkVersion="29" />` in the _AndroidManifest.xml_.
 
-In `Android >=29`, Write permissions to the gallery app are allowed by default.
-> **💡**
-In older articles and projects, sometimes it is written to add the `android:requestLegacyExternalStorage="true"` key.
-But the key is basically unnecessary. Because, that was added as a temporary measure when Google changed the system regarding storage 
-and its permissions in Android API 29.
-
+In `Android >29`, Write permissions to the gallery app are allowed by default.
 
 ### Docs
 - [Request necessary permissions](https://developer.android.com/training/data-storage/shared/media#request-permissions)
