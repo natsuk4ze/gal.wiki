@@ -8,7 +8,7 @@ If an attempt is made to save media that is not supported by the OS, this packag
 
 
 
-If you encounter a `GalException` with a major file type such as mp4, please check and see if the format (video codec) is supported by the OS.
+If you got a `GalException.notSupportedFormat` with a major file type such as mp4, please check and see if the format (video codec) is supported by the OS.
 Both the file type and format (video codec) must be supported.
 
 > If you want to save a video with an unsupported video codec, you may need to re-encode the video using [ffmpeg_kit_flutter](https://pub.dev/packages/ffmpeg_kit_flutter).
