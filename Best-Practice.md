@@ -1,6 +1,6 @@
 # Use `try-catch`
 
-Use `try-catch` in production code. `Gal` `throw`s a `GalException` if an error occurs 
+Use `try-catch` in production code. `Gal` throws a `GalException` if an error occurs 
 while saving media. You can get a message for each type with `GalException.type.message`.
 
 ```dart
