@@ -14,5 +14,5 @@ Both the file type and format (video codec) must be supported.
 > If you want to save a video with an unsupported video codec, you may need to re-encode the video using [ffmpeg_kit_flutter](https://pub.dev/packages/ffmpeg_kit_flutter).
 
 ## Docs
-- [iOS Supported Formats](https://support.apple.com/en-in/guide/motion/motn1252ada3/mac)
+- [iOS and macOS Supported Formats](https://support.apple.com/en-in/guide/motion/motn1252ada3/mac)
 - [Android Supported Formats](https://developer.android.com/guide/topics/media/media-formats)
