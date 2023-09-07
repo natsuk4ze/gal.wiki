@@ -1,9 +1,9 @@
 # Overview
-In iOS, it is not possible to save media to an album using only `NSPhotolibraryAddUsageDescription`. This is a swift limitation. If you have any complaints, please make a request to swift. 
+In iOS and macOS, it is not possible to save media to an album using only `NSPhotolibraryAddUsageDescription`. This is a swift limitation. If you have any complaints, please make a request to swift. 
 
 `Gal.hasAccess(toAlbum: true)` returns `true` when `NSPhotoLibraryUsageDescription` is `limited` or `all`. If you want to put media in an album created by users or other apps, you should avoid using `Gal.hasAccess` for confirmation.
 
-|             | Android | iOS       |
+|             | Android | iOS and macOS |
 |-------------|---------|-----------|
 | Just put | WRITE_EXTERNAL_STORAGE | NSPhotoLibraryAddUsageDescription or NSPhotoLibraryUsageDescription (limited, all) |
 | Put to album ur app created (will create)| WRITE_EXTERNAL_STORAGE | NSPhotoLibraryUsageDescription (limited, all) |
@@ -36,7 +36,7 @@ In `Android >29`, Write permissions to the gallery app are allowed by default.
 In `iOS >=11`, Write permissions to the gallery app requires the explicit statement  
 `<key>NSPhotoLibraryUsageDescription</key>` in the _info.plist_.
 
-In `iOS >=14`, Apple's "Enhanced Privacy Experience" recommends using 
+In `iOS >=14` and `macOS` , Apple's "Enhanced Privacy Experience" recommends using 
 `<key>NSPhotLibraryAddUsageDescription</key>` for write-only.
 
 Even for write-only use, `<key>NSPhotoLibraryUsageDescription</key>` is required to save to an album.
@@ -53,7 +53,7 @@ Talks about the version to which access is not granted by default (`Android >=23
 It will appear until the user checks the "Never show again" box in the dialog  
 and chooses to reject it, or until the user chooses to reject it from the app settings.
 
-## iOS
+## iOS and macOS
 Due to Apple restrictions, it can basically only be displayed once.
 
 ### Docs
