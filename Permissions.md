@@ -3,11 +3,11 @@ In iOS and macOS, it is not possible to save media to an album using only `NSPho
 
 `Gal.hasAccess(toAlbum: true)` returns `true` when `NSPhotoLibraryUsageDescription` is `limited` or `all`. If you want to put media in an album created by users or other apps, you should avoid using `Gal.hasAccess` for confirmation.
 
-|             | Android | iOS and macOS |
-|-------------|---------|-----------|
-| Just put | WRITE_EXTERNAL_STORAGE | NSPhotoLibraryAddUsageDescription or NSPhotoLibraryUsageDescription (limited, all) |
-| Put to album ur app created (will create)| WRITE_EXTERNAL_STORAGE | NSPhotoLibraryUsageDescription (limited, all) |
-| Put to album created by users or other apps | ❌ | NSPhotoLibraryUsageDescription (all) |
+|             | Android | iOS and macOS | Windows |
+|-------------|---------|-----------|------------|
+| Just put | WRITE_EXTERNAL_STORAGE | NSPhotoLibraryAddUsageDescription or NSPhotoLibraryUsageDescription (limited, all) | _ |
+| Put to album ur app created (will create)| WRITE_EXTERNAL_STORAGE | NSPhotoLibraryUsageDescription (limited, all) | _ |
+| Put to album created by users or other apps | ❌ | NSPhotoLibraryUsageDescription (all) | _ |
 
 > **🚨**
 If you try to save media in an album created by users or other apps with `NSPhotoLibraryUsageDescription` set to `limited`, `gal` will create a new album since it cannot reference that album.
@@ -31,7 +31,7 @@ In `Android >29`, Write permissions to the gallery app are allowed by default.
 - [uses-permission](https://developer.android.com/guide/topics/manifest/uses-permission-element)
 - [api-level](https://feel-log.net/android/developer/api-level)
 
-## iOS
+## iOS and macOS
 
 In `iOS >=11`, Write permissions to the gallery app requires the explicit statement  
 `<key>NSPhotoLibraryUsageDescription</key>` in the _info.plist_.
