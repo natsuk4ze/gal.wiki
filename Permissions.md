@@ -1,13 +1,15 @@
 # Overview
-In iOS and macOS, it is not possible to save media to an album using only `NSPhotolibraryAddUsageDescription`. This is a swift limitation. If you have any complaints, please make a request to swift. 
 
-`Gal.hasAccess(toAlbum: true)` returns `true` when `NSPhotoLibraryUsageDescription` is `limited` or `all`. If you want to put media in an album created by users or other apps, you should avoid using `Gal.hasAccess` for confirmation.
-
+Note that saving to an album may require additional permissions.
 |             | Android | iOS and macOS | Windows |
 |-------------|---------|-----------|------------|
 | Just put | WRITE_EXTERNAL_STORAGE | NSPhotoLibraryAddUsageDescription or NSPhotoLibraryUsageDescription (limited, all) | _ |
 | Put to album ur app created (will create)| WRITE_EXTERNAL_STORAGE | NSPhotoLibraryUsageDescription (limited, all) | _ |
 | Put to album created by users or other apps | ❌ | NSPhotoLibraryUsageDescription (all) | _ |
+
+In iOS and macOS, it is not possible to save media to an album using only `NSPhotolibraryAddUsageDescription`. This is a swift limitation. If you have any complaints, please make a request to swift. 
+
+`Gal.hasAccess(toAlbum: true)` returns `true` when `NSPhotoLibraryUsageDescription` is `limited` or `all`. If you want to put media in an album created by users or other apps, you should avoid using `Gal.hasAccess` for confirmation.
 
 > **🚨**
 If you try to save media in an album created by users or other apps with `NSPhotoLibraryUsageDescription` set to `limited`, `gal` will create a new album since it cannot reference that album.
