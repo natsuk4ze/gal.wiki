@@ -1,6 +1,6 @@
 # Overview
 
-Note that saving to an album may require additional permissions.
+iOS requires additional permissions to save to an album. You should make sure it is worth it.
 |             | Android | iOS and macOS | Windows |
 |-------------|---------|-----------|------------|
 | Just put | WRITE_EXTERNAL_STORAGE | NSPhotoLibraryAddUsageDescription or NSPhotoLibraryUsageDescription (limited, all) | _ |
