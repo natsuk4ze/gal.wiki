@@ -4,7 +4,7 @@ Basically, `gal` automatically identifies formats and saves media. Therefore, us
 If an attempt is made to save media that is not supported by the OS, this package will `throw` a `GalException.notSupportedFormat`.
 
 > **⚠️**
-**File names must include the extension**. Saving files without file extensions is currently not supported as it may cause unexpected behavior or make them unrecognizable to the gallery app. Windows `putImage` and `putVideo` will save the file regardless of its format.
+**File names must include the extension**. Saving files without file extensions is not supported as it may cause unexpected behavior or make them unrecognizable to the gallery app. Windows `putImage` and `putVideo` will save the file regardless of its format.
 
 
 
