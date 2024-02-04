@@ -34,5 +34,4 @@ The primary advantage of `putImage` is file extension is to be taken over from t
 
 |  **Feature**  |      putImage      |            putImageBytes             |
 |---------------|--------------------|------------------------------------- |
-| **File Name** |    Same as input   |  "image" or "IMG"$detectedExtension  |
 | **File Type** |    Same as input   |              Auto detect             |
