@@ -28,9 +28,9 @@ enum GalExceptionType {
 
 # `putImage` vs `putImageBytes`
 
-If there is no particular reason, you should use `putImage`.
+putImage requires a temporary file, but is safe because the extension of that file and the output file will always be the same.
 
-The primary advantage of `putImage` is file extension is to be taken over from the filename. Conversely, with `putImageBytes`, this is determined automatically and may result in unintended behavior with minor devices and extensions.
+putImageBytes does not require a temporary file, but instead the extension is automatically determined by the OS. In many cases this will not be a problem, but minorities should be aware of this if they wish to specify an extension or OS.
 
 |  **Feature**  |      putImage      |            putImageBytes             |
 |---------------|--------------------|------------------------------------- |
