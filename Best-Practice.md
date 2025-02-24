@@ -35,3 +35,4 @@ The primary advantage of `putImage` is file extension is to be taken over from t
 |  **Feature**  |      putImage      |            putImageBytes             |
 |---------------|--------------------|------------------------------------- |
 | **File Type** |    Same as input   |              Auto detect             |
+| **Tmp file** |    necessary   |             unnecessary             |
