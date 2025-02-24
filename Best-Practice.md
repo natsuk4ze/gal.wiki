@@ -28,9 +28,9 @@ enum GalExceptionType {
 
 # `putImage` vs `putImageBytes`
 
-putImage requires a temporary file, but is safe because the extension of that file and the output file will always be the same.
+`putImage` requires a temporary file, but is safe because the extension of that file and the output file will always be the same.
 
-putImageBytes does not require a temporary file, but instead the extension is automatically determined by the OS. In many cases this will not be a problem, but minorities should be aware of this if they wish to specify an extension or OS.
+`putImageBytes` does not require a temporary file, but instead the extension is automatically determined by the OS. In many cases this will not be a problem, but minorities should be aware of this if they wish to specify an extension or OS.
 
 |  **Feature**  |      putImage      |            putImageBytes             |
 |---------------|--------------------|------------------------------------- |
